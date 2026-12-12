@@ -1,0 +1,4 @@
+module SynthCore {
+umbrella "/Users/shalakosnell/Documents/GitHub/DCOModel6A/Sources/SynthCore/include"
+export *
+}

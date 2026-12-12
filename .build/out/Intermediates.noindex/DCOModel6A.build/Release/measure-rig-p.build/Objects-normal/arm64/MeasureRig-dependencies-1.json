@@ -1,0 +1,592 @@
+[
+  {
+    "isFramework" : true,
+    "moduleName" : "AVFAudio",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/AVFAudio-14U2RCTQ5OWJ2.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "AVFoundation",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/AVFoundation-1TGLP5CUXL1ZF.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "AudioToolbox",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/AudioToolbox-1GKAD5PXD1HN1.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Combine",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Combine-2FSA11KJCRUBY.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreAudio",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-39G044ZQBP4QF.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-166KTZ9H3WT4G.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreGraphics",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-1DDZC8TF0M6IY.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreImage",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-1NPTA1YG0Z7EG.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "CoreMIDI",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMIDI-17N1MLLKTJCWY.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreMedia",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-3J4N2OGKW8WDQ.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "CoreVideo",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-3R6AU1ROLSS3R.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Darwin",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-Y51BRXEYSJHW.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Dispatch",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-JRKKKO2471ZY.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "Foundation",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-20FP3I9QSB5KZ.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "IOKit",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-1M27O4X95X6YP.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "ImageIO",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-1GY5I1RPDWOL7.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "MediaToolbox",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/MediaToolbox-CNPUTDNOFXO7.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Metal",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-6NPMG5URKS37.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-JGAJBNUETH6M.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Observation",
+    "modulePath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/Observation.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "QuartzCore",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-218BJQF65823D.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Swift",
+    "modulePath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/Swift.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "Synchronization",
+    "modulePath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/Synchronization.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "System",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/System-22UFB00ZG13QD.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-38YFTT2TNRZVE.swiftmodule"
+  },
+  {
+    "isFramework" : true,
+    "moduleName" : "VideoToolbox",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/VideoToolbox-13S8JN4KLK315.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "XPC",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-1FY43MTAPEFBT.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float",
+    "modulePath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/_Builtin_float.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_Concurrency",
+    "modulePath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/_Concurrency.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-3OWTH1CA2EEEY.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-1CNBDY4OCSY4J.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-1WJDE4VQF118R.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "_StringProcessing",
+    "modulePath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/swift\/macosx\/_StringProcessing.swiftmodule\/arm64-apple-macos.swiftmodule"
+  },
+  {
+    "isFramework" : false,
+    "moduleName" : "simd",
+    "modulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/simd-2EZWT7PZZE3WA.swiftmodule"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/AVFAudio.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/AVFAudio-AYDEK7V41IT4YKG4DQWUVBF5Z.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AVFAudio"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/AVFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/AVFoundation-96N08XCDTT06CTOLBVKU1S9EZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AVFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/ApplicationServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/ApplicationServices-E08FPXUIGOWN6X4CF3LU9ZSYW.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ApplicationServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/AudioToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/AudioToolbox-4E0IIUN9E2134VGNLO1UQNPUH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "AudioToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CFNetwork.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CFNetwork-54OCU1ZYLP4DCW5720LF2Q3VI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CFNetwork"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/cups.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CUPS-5ASK18U90PGJB02CZPJHN2H93.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CUPS"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/Carbon.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Carbon-AT97A2P81FAIC6U0I68YQZWNC.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Carbon"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/ColorSync.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/ColorSync-16MMCOE0I1D12JRM4A7IOYS8R.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ColorSync"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreAudio.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudio-753T2DN3CPJVU25HVWDC2QFYH.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudio"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreAudioTypes.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreAudioTypes-AQSEFBSVY9MZZ1EH1UQLVVH9L.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreAudioTypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreFoundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreFoundation-8F03YTQZR5OUTEO92QLH0ZPOV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreFoundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreGraphics.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreGraphics-38HMSQ159E0U1AS43OLQLCOSB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreGraphics"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreImage.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreImage-7AN4VGA0N2JPCE893C2BBYQK4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreImage"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreMIDI.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMIDI-D1B3BBWFYT7V9P0VCI41URP9N.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMIDI"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreMedia.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreMedia-865DWWZJNJTCEBTQEOT55BWP4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreMedia"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreServices.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreServices-AAW0YTFW97U7GHKS07DRS6REN.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreServices"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreText.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreText-68QC5G03IV153VZTN57VKVT75.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreText"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/CoreVideo.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/CoreVideo-EZB7Z0PSLS20GP3ISXZ728D4K.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "CoreVideo"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/Darwin.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Darwin-3VRRR5P0TSPOL6XPNIQACYT8J.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Darwin"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/DiskArbitration.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/DiskArbitration-3COOEAK38B0N35C9O0D1I03IR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "DiskArbitration"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/dispatch.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Dispatch-5Z8RR5VLMI9OVOVFRDFTUFI5M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Dispatch"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/Foundation.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Foundation-BWPHMBQG0VBNEN7P6BXEUEL2L.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Foundation"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/IOKit.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/IOKit-C9GCWLSTXON6E86IMYLTLZH85.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOKit"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/IOSurface.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/IOSurface-8PO9ING21UFM757H5S3CAUGF9.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "IOSurface"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/ImageIO.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/ImageIO-1K9E2AJY4CSIV0EF7EP10EDAA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ImageIO"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinBasic.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/MachO-PB6Z7ZZXIYU9JUQY3CRPNGDO.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MachO"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/MediaToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/MediaToolbox-2R58RHSJG1XFPZKAOLUQNQNLI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "MediaToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/Metal.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Metal-BISK4A4BFZJTGMWIJJ9N7EXYF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Metal"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/ObjectiveC.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/ObjectiveC-A57010PG8QH7KCUK1ZNUL9JFR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ObjectiveC"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/OpenGL.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/OpenGL-CU346UTZSO9PY8UHR0Z5VBQ4Y.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "OpenGL"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/QuartzCore.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/QuartzCore-Z6WC9NLRNLW39JGVSFIB8JBQ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "QuartzCore"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/Security.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/Security-594J1RJK5XL9AJAJR4PV2VUQB.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "Security"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/SwiftShims-2I78RRPG2PM0T6L4QX1ZE4WXI.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "SwiftShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/UniformTypeIdentifiers.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/UniformTypeIdentifiers-AV1B62X0OW85YW45RL0TFC2VD.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "UniformTypeIdentifiers"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/System\/Library\/Frameworks\/VideoToolbox.framework\/Modules\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/VideoToolbox-CPUYBK60BZJ50KQ5H98PAEU12.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "VideoToolbox"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/xpc.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/XPC-A7XZFB8T6IHGRBX3WEH9IHUP3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "XPC"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_AvailabilityInternal-BZ6BMG3I56094P44WR89UTLW6.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_AvailabilityInternal"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_float-BCS6KY11E2UTYY2RD9O5F1OYX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_float"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_intrinsics-2DCZD8M0RSZU42MIZBMM0T04T.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_intrinsics"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_inttypes-GJFAGI1XYWRCJE1IMK48257L.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_inttypes"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_limits-CGBUF5KCQ5LLABM3EF8ICMESZ.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_limits"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdarg-A8CC07F6CG16BC627GGYU72UA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdarg"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdbool-1RQALJ1KDBQHD0B1TQIRQECE5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdbool"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stddef-88MYBNHNYUV6OSVOA9XODV660.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stddef"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_stdint-LZFFTOFG5APQB7BTE5PG3GWR.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_stdint"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_Builtin_tgmath-DIYQRQSL41E4BHZRIMPEU0IO4.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_Builtin_tgmath"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation1.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation1-CQ61VCQ02XWTSHTCKA8B6PEKU.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation1"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation2-OBN1344USON4DL0304OI9UIL.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation2"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation3.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_DarwinFoundation3-4OM1AY2IWSA0E7QIMBCB6DPIM.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_DarwinFoundation3"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/swift\/shims\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/_SwiftConcurrencyShims-28KFLHCZZQDWOOQDJ09GK6V2M.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "_SwiftConcurrencyShims"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/launch.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/launch-BGJ14D0B12GS9PG2G6HUCNYEX.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "launch"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/libDER\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/libDER-9I5FELZNJK5VB1FQ2354KFBKA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libDER"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/libkern.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/libkern-DT8D85FL539H2MI9O2XYCN8R3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "libkern"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/os_object-DG4CTFUOM1A1HWBAGBW0OEFJ0.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_object"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/os.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/os_workgroup-DR0RVI2O84MH9XN47FYKLKYI3.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "os_workgroup"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/ptrauth-6NU3M9E7MWW3MC9G35CG641OF.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrauth"
+  },
+  {
+    "clangModuleMapPath" : "\/Users\/shalakosnell\/Library\/Developer\/Toolchains\/swift-6.4.2-RELEASE.xctoolchain\/usr\/lib\/clang\/21\/include\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/ptrcheck-CLK48G6LU8JNPKSX3U91ID8K5.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "ptrcheck"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/simd\/module.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/simd-HJU9N1H7TJ6GWRY071EISXYA.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "simd"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/c_standard_library.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/string_h-4KT632C51WB7LI7PVU8TQC9JV.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "string_h"
+  },
+  {
+    "clangModuleMapPath" : "\/Applications\/Xcode.app\/Contents\/Developer\/Platforms\/MacOSX.platform\/Developer\/SDKs\/MacOSX.sdk\/usr\/include\/DarwinFoundation2.modulemap",
+    "clangModulePath" : "\/Users\/shalakosnell\/Documents\/GitHub\/DCOModel6A\/.build\/out\/SDKExplicitPrecompiledModules\/sys_types-DY6SYAKR4QKMMPY0SQ47KAKET.pcm",
+    "isBridgingHeaderDependency" : false,
+    "isFramework" : false,
+    "moduleName" : "sys_types"
+  }
+]

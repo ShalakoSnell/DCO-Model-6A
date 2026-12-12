@@ -1,0 +1,11 @@
+{
+  "/Users/shalakosnell/Documents/GitHub/DCOModel6A/Sources/MeasureRig/Juno106.swift" : {
+    "abi-baseline-json" : "/Users/shalakosnell/Documents/GitHub/DCOModel6A/.build/out/Intermediates.noindex/DCOModel6A.build/Release/measure-rig-p.build/Objects-normal/arm64/MeasureRig.abi.json",
+    "const-values" : "/Users/shalakosnell/Documents/GitHub/DCOModel6A/.build/out/Intermediates.noindex/DCOModel6A.build/Release/measure-rig-p.build/Objects-normal/arm64/measure-rig-primary.swiftconstvalues",
+    "dependencies" : "/Users/shalakosnell/Documents/GitHub/DCOModel6A/.build/out/Intermediates.noindex/DCOModel6A.build/Release/measure-rig-p.build/Objects-normal/arm64/measure-rig-primary.d",
+    "diagnostics" : "/Users/shalakosnell/Documents/GitHub/DCOModel6A/.build/out/Intermediates.noindex/DCOModel6A.build/Release/measure-rig-p.build/Objects-normal/arm64/measure-rig-primary.dia",
+    "swiftdoc" : "/Users/shalakosnell/Documents/GitHub/DCOModel6A/.build/out/Intermediates.noindex/DCOModel6A.build/Release/measure-rig-p.build/Objects-normal/arm64/MeasureRig.swiftdoc",
+    "swiftmodule" : "/Users/shalakosnell/Documents/GitHub/DCOModel6A/.build/out/Intermediates.noindex/DCOModel6A.build/Release/measure-rig-p.build/Objects-normal/arm64/MeasureRig.swiftmodule",
+    "swiftsourceinfo" : "/Users/shalakosnell/Documents/GitHub/DCOModel6A/.build/out/Intermediates.noindex/DCOModel6A.build/Release/measure-rig-p.build/Objects-normal/arm64/MeasureRig.swiftsourceinfo"
+  }
+}
