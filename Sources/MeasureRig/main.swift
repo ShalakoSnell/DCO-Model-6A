@@ -3,7 +3,7 @@ import Foundation
 
 // measure-rig: measures a real Roland Juno-106 for DCO Model 6A.
 //   swift run -c release measure-rig <command> [options]
-// Commands: devices, verify, level, run, patches. See README.md.
+// Commands: devices, verify, recheck, voices, level, run, spread, patches. See README.md.
 
 struct RigError: Error, CustomStringConvertible {
     let description: String
@@ -577,15 +577,36 @@ func runTests(_ o: Options) throws {
         tests = tests.filter { $0.group == only || $0.name.hasPrefix(only) }
         guard !tests.isEmpty else { throw RigError("No tests match \"\(only)\". Groups: filter, chorus, osc, env, hpf, voices, lfo") }
     }
+    try record(tests, o, title: "RUN", folder: "run") { physicalSetupReminder(o) }
+}
+
+/// Voice spread: every voice measured separately. Needs Poly 1, which SysEx can't set.
+func spread(_ o: Options) throws {
+    try record(TestPlan.spread(), o, title: "SPREAD", folder: "spread",
+               extra: ["poly_mode": "Poly 1", "notes_per_recording": TestPlan.spreadNotes]) {
+        physicalSetupReminder(o)
+        print("\nSPREAD needs POLY 1: the 106 then hands each new note to the next voice.")
+        while !Console.yes("Is the POLY 1 button lit?") {
+            print("  Press POLY 1 on the 106, then answer again.")
+        }
+        print("  Each recording plays C3 twelve times (every voice twice), so the first note")
+        print("  of every recording is the same voice. Analyse afterwards with:")
+        print("    python3 tools/analyze_spread.py <the spread_... folder>")
+    }
+}
+
+/// Records a list of tests to WAV files plus manifest.json in a new timestamped folder.
+func record(_ tests: [RigTest], _ o: Options, title: String, folder: String,
+            extra: [String: Any] = [:], setup: () -> Void) throws {
     let midi = try openMidi(o)
     let rec = try Recorder(channels: o.inputs)
     print(rec.description)
 
     let total = tests.reduce(0.0) { $0 + $1.length + TestPlan.preroll + 0.6 }
-    print("\nRUN: \(tests.count) recordings, about \(Int(total / 60) + 1) minutes. Hands off the 106 once it starts.")
-    physicalSetupReminder(o)
+    print("\n\(title): \(tests.count) recordings, about \(Int(total / 60) + 1) minutes. Hands off the 106 once it starts.")
+    setup()
 
-    let dir = try makeDir(o.outDir + "/run_" + timestamp())
+    let dir = try makeDir(o.outDir + "/\(folder)_" + timestamp())
     var manifest: [[String: Any]] = []
     let manifestURL = dir.appendingPathComponent("manifest.json")
 
@@ -638,9 +659,11 @@ func runTests(_ o: Options) throws {
             },
             "peak_dbfs": peaks,
         ])
-        try writeJSON(["sample_rate": rec.sampleRate, "audio_device": rec.deviceName,
-                       "inputs": rec.channels.map { $0 + 1 }, "midi_channel": o.channel + 1,
-                       "recordings": manifest], to: manifestURL)
+        var header: [String: Any] = ["sample_rate": rec.sampleRate, "audio_device": rec.deviceName,
+                                     "inputs": rec.channels.map { $0 + 1 }, "midi_channel": o.channel + 1,
+                                     "recordings": manifest]
+        header.merge(extra) { a, _ in a }
+        try writeJSON(header, to: manifestURL)
     }
 
     midi.sendPanel(.home, layout: layout)
@@ -715,6 +738,7 @@ func help() {
       voices     Plays one note 12 times and measures each voice (finds a weak or dead voice)
       level      Plays the loudest test sound so you can set the interface gain
       run        Records the full test plan (~10 min) to WAV files + manifest.json
+      spread     Records each voice separately (~5 min, needs POLY 1): voice-to-voice differences
       patches    Copies your own patches as you select them on the 106
 
     Options:
@@ -749,6 +773,7 @@ do {
     case "voices": try voiceCheck(o)
     case "level": try level(o)
     case "run": try runTests(o)
+    case "spread": try spread(o)
     case "patches": try patches(o)
     default: help()
     }

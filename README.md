@@ -2,6 +2,8 @@
 
 A six-voice DCO polysynth modelled on a real Roland Juno-106: not on schematics or memory, but on recordings of one specific, working instrument.
 
+![DCO Model 6A VST3 panel](docs/plugin.png)
+
 ## How it sounds like the real thing
 
 The 106 was driven over MIDI SysEx by a measurement rig that set every slider and switch, played test notes, and recorded the results: 95 recordings covering the filter, resonance, envelopes, oscillators, high-pass filter, chorus, LFO and voice-to-voice differences. The engine was then tuned against those recordings until it matched:
@@ -23,6 +25,10 @@ DCO Model 6A is free software under the GNU GPL v3 or later (see `LICENSE`). It 
 ## What's here
 
 The sound engine (`Sources/SynthCore`) is plain C++ and runs anywhere with a C++17 compiler: the Mac app, the VST3 plugin and, next, a Raspberry Pi Zero 2 W. The Mac app (`Sources/DCOModel6A`) adds a vintage-style panel, a playable keyboard, CoreAudio output and CoreMIDI input. On top of the measured core there are optional extras (a second oscillator, envelope and LFO, and an 8-slot mod matrix), all off by default so the core sounds exactly as measured.
+
+## Mac app
+
+![Mac app, CORE page](docs/app-core.png)
 
 ## Build and run
 
@@ -129,9 +135,18 @@ swift run -c release measure-rig recheck    # ~3 min: filter sweep + polarity sw
 swift run -c release measure-rig voices     # plays C3 x12 and measures each of the six voices
 swift run -c release measure-rig level      # set the interface gain (peaks -10 to -4 dBFS)
 swift run -c release measure-rig run        # the full test plan: 95 recordings, ~10 minutes, hands off
+swift run -c release measure-rig spread     # voice-to-voice differences: 10 recordings, ~5 minutes, needs POLY 1
 swift run -c release measure-rig patches    # optional: copy your own patches by selecting them
 ```
 Run one part of the plan: `measure-rig run --only filter` (groups: filter, chorus, osc, env, hpf, voices, lfo). Everything is saved under `./Recordings`.
+
+**Voice spread.** Each of the 106's six voices has its own filter and VCA chip, so they differ slightly. `spread` measures each one: press **POLY 1** first (it can't be set over SysEx), so every new note goes to the next voice. Each recording plays C3 twelve times, two laps of the voices, and covers self-oscillation at three cutoffs, a saw through a closed filter, noise into resonance, an open saw, a pulse wave and the envelope. Then analyse it (needs `pip3 install numpy scipy`):
+
+```bash
+python3 tools/analyze_spread.py Recordings/spread_<date>
+```
+
+It prints each voice's cutoff, level, pitch, resonance, pulse width and envelope as offsets from the average voice and saves `spread.json` next to the recordings. Voices are named A–F in playing order, not by voice board. If the two laps don't agree on which voice is which, it warns that POLY 1 probably wasn't on.
 
 You only touch what the tool asks you to. If `verify` reports failures, don't record yet: the `verify_...json` file holds the raw bytes your 106 sent, which is what's needed to correct the switch layout. Attach it to a GitHub issue.
 
