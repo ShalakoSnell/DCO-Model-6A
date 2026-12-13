@@ -131,6 +131,7 @@ public:
         noteTime_ = 0.0f;
         order_ = order;
         active_ = true;
+        jumpStart_ = true;
     }
 
     void release() {
@@ -294,6 +295,17 @@ public:
         // Self-oscillation level: set by where the loop saturates, so scale the saturation point.
         const float driveV = c.drive * std::exp(-0.115129f * spread * trimLevelDb_);  // 10^(-dB/20)
         const float driveInvV = 1.0f / driveV;
+        // Measured: the hardware filter is already self-oscillating behind the closed VCA, so a
+        // note at RES 10 sounds at once even at low cutoff (90% level in ~0.1 s at cutoff 2,
+        // ~0.02 s at 3). A model voice starts from silence and would take ~1 s to build up there,
+        // so measured models start an idle filter at a self-oscillation-sized level instead.
+        if (jumpStart_) {
+            jumpStart_ = false;
+            if (!c.basic && k >= 4.0f && std::fabs(s_[0]) + std::fabs(s_[3]) < 1e-3f) {
+                const float a = 0.5f * driveInvV;
+                s_[0] = a; s_[1] = 0.0f; s_[2] = -a; s_[3] = 0.0f;
+            }
+        }
         const bool useSaw = c.sawLvl != 0.0f, usePulse = c.pulseLvl != 0.0f;
         const bool useSub = c.subLvl != 0.0f, useNoise = c.noiseLvl != 0.0f;
         const float gateTarget = gate_ ? 1.0f : 0.0f;
@@ -479,6 +491,7 @@ private:
     float phase2_ = 0.0f, syncCorr_ = 0.0f;
     OnePole noiseLp_;
     float s_[4] = {0, 0, 0, 0};
+    bool jumpStart_ = false;   // first block after note-on (self-oscillation start, measured models)
 
     float pitchTol_ = 0, cutoffTol_ = 0, envTol_ = 0;
     float trimOct_ = 0, trimSlope_ = 0, trimK_ = 0, trimLevelDb_ = 0;

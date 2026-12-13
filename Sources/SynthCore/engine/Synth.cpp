@@ -185,12 +185,23 @@ void Synth::prepareBlock(int n) {
     if (quality_ == Quality::Basic) prepareBasic(c); else prepareMeasured(c);
     c.vcaGate = discrete(P::VcaMode) == 1;
     c.vcaGain = 1.4f * smooth(P::VcaLevel);
-    c.sustain = smooth(P::EnvS);
+    if (quality_ == Quality::Basic) {
+        c.sustain = smooth(P::EnvS);
+    } else {
+        // Measured (leftovers 2026-12-13): sustain level at each SUSTAIN step, VCA in ENV mode.
+        // Nearly linear in amplitude, slightly lower at the bottom (S1 = -21.2 dB, not -20).
+        static const float susX[] = {0.0f, 0.1f, 0.2f, 0.3f, 0.4f, 0.5f, 0.6f, 0.7f, 0.8f, 0.9f, 1.0f};
+        static const float susY[] = {0.0f, 0.0871f, 0.1841f, 0.2884f, 0.3936f, 0.4955f,
+                                     0.5957f, 0.6998f, 0.8035f, 0.9016f, 1.0f};
+        c.sustain = linInterp(smooth(P::EnvS), susX, susY);
+    }
     c.analog = smooth(P::Analog);
     c.pitchOffset = 12.0f * static_cast<float>(discrete(P::DcoRange) - 1) + bendSemis_;
     c.pw = smooth(P::DcoPwm);
     c.pwmFromLfo = discrete(P::DcoPwmMode) == 0;
-    c.lfoOct = 3.0f * smooth(P::VcfLfo);
+    // VCF LFO depth: measured (leftovers 2026-12-13) as 0.68 octaves peak to peak per step,
+    // linear in the slider, the same at cutoff 4 and 6: +/-3.4 octaves at 10.
+    c.lfoOct = (quality_ == Quality::Basic ? 3.0f : 3.4f) * smooth(P::VcfLfo);
     c.kybd = smooth(P::VcfKybd);  // measured: ~1 octave per octave at 10, pivot near C4
 
     prepareExtras(c);

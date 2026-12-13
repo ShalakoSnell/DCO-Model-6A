@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Engine (Eco and Real), from the `leftovers` session (2026-12-13): measured sustain curve (S1 is -21.2 dB, not -20); VCF LFO depth +/-3.4 octaves at 10 (was 3.0, measured 0.68 octaves peak to peak per step); self-oscillation now sounds at once at low cutoff, like the hardware (the model took ~1 s to build up at cutoff 2-3). LFO PWM depth already matched. Basic unchanged.
 - Engine (Eco and Real): measured voice spread. Each voice gets one of the reference 106's six measured filter chips: cutoff offset and scale error, resonance and self-oscillation level (`VoiceTrims.h`). Full size at the default Analog 0.4. Basic is unchanged (bit-identical).
 - Engine (Eco and Real): a repeated key goes back to the free voice that last played it, as measured on the 106, so a repeated note keeps its voice's colour.
 - Engine (Eco and Real): slow random cutoff drift reduced to match the hardware (one voice wandered under 3 cents over two minutes).

@@ -59,7 +59,7 @@ def inst_freq(x, fs, hop=0.01, win=0.04):
     w = np.hanning(n)
     for i in range(0, len(x) - n, h):
         X = np.abs(np.fft.rfft(x[i:i + n] * w, 4 * n))
-        k = int(np.argmax(X[4:])) + 4
+        k = min(int(np.argmax(X[4:])) + 4, len(X) - 2)
         a, b, c = np.log(X[k - 1:k + 2] + 1e-20)
         p = 0.5 * (a - c) / (a - 2 * b + c)
         out.append((k + p) * fs / (4 * n))
