@@ -1,0 +1,1413 @@
+{
+  "audio_device" : "Clarett+ 8Pre",
+  "inputs" : [
+    1,
+    2
+  ],
+  "midi_channel" : 1,
+  "notes_per_recording" : 12,
+  "poly_mode" : "Poly 1",
+  "recordings" : [
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 1.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 2
+        },
+        {
+          "note_off" : 48,
+          "t" : 3.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 4
+        },
+        {
+          "note_off" : 48,
+          "t" : 5.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 6
+        },
+        {
+          "note_off" : 48,
+          "t" : 7.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 8
+        },
+        {
+          "note_off" : 48,
+          "t" : 9.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 10
+        },
+        {
+          "note_off" : 48,
+          "t" : 11.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 12
+        },
+        {
+          "note_off" : 48,
+          "t" : 13.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 14
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 16
+        },
+        {
+          "note_off" : 48,
+          "t" : 17.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 18
+        },
+        {
+          "note_off" : 48,
+          "t" : 19.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 20
+        },
+        {
+          "note_off" : 48,
+          "t" : 21.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 22
+        },
+        {
+          "note_off" : 48,
+          "t" : 23.5
+        }
+      ],
+      "file" : "spread_selfosc_cut4.wav",
+      "group" : "spread",
+      "length_s" : 24.100000000000001,
+      "name" : "spread_selfosc_cut4",
+      "notes" : "Oscillators off, RES 10: cutoff per voice · 12×C3, 1.5 s on, every 2 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 0,
+        "dco_pwm" : 0,
+        "dco_sub" : 0,
+        "env_a" : 0,
+        "env_d" : 0,
+        "env_r" : 0,
+        "env_s" : 10,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : false,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : false,
+        "vca_level" : 5,
+        "vca_mode" : "GATE",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 4,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 10
+      },
+      "peak_dbfs" : [
+        -33.482054504547968,
+        -33.168666415487664
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        34,
+        23
+      ]
+    },
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 1.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 2
+        },
+        {
+          "note_off" : 48,
+          "t" : 3.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 4
+        },
+        {
+          "note_off" : 48,
+          "t" : 5.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 6
+        },
+        {
+          "note_off" : 48,
+          "t" : 7.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 8
+        },
+        {
+          "note_off" : 48,
+          "t" : 9.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 10
+        },
+        {
+          "note_off" : 48,
+          "t" : 11.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 12
+        },
+        {
+          "note_off" : 48,
+          "t" : 13.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 14
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 16
+        },
+        {
+          "note_off" : 48,
+          "t" : 17.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 18
+        },
+        {
+          "note_off" : 48,
+          "t" : 19.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 20
+        },
+        {
+          "note_off" : 48,
+          "t" : 21.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 22
+        },
+        {
+          "note_off" : 48,
+          "t" : 23.5
+        }
+      ],
+      "file" : "spread_selfosc_cut6.wav",
+      "group" : "spread",
+      "length_s" : 24.100000000000001,
+      "name" : "spread_selfosc_cut6",
+      "notes" : "Oscillators off, RES 10: cutoff per voice · 12×C3, 1.5 s on, every 2 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 0,
+        "dco_pwm" : 0,
+        "dco_sub" : 0,
+        "env_a" : 0,
+        "env_d" : 0,
+        "env_r" : 0,
+        "env_s" : 10,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : false,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : false,
+        "vca_level" : 5,
+        "vca_mode" : "GATE",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 6,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 10
+      },
+      "peak_dbfs" : [
+        -33.436753292340235,
+        -33.123793550616874
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        34,
+        23
+      ]
+    },
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 1.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 2
+        },
+        {
+          "note_off" : 48,
+          "t" : 3.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 4
+        },
+        {
+          "note_off" : 48,
+          "t" : 5.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 6
+        },
+        {
+          "note_off" : 48,
+          "t" : 7.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 8
+        },
+        {
+          "note_off" : 48,
+          "t" : 9.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 10
+        },
+        {
+          "note_off" : 48,
+          "t" : 11.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 12
+        },
+        {
+          "note_off" : 48,
+          "t" : 13.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 14
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 16
+        },
+        {
+          "note_off" : 48,
+          "t" : 17.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 18
+        },
+        {
+          "note_off" : 48,
+          "t" : 19.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 20
+        },
+        {
+          "note_off" : 48,
+          "t" : 21.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 22
+        },
+        {
+          "note_off" : 48,
+          "t" : 23.5
+        }
+      ],
+      "file" : "spread_selfosc_cut8.wav",
+      "group" : "spread",
+      "length_s" : 24.100000000000001,
+      "name" : "spread_selfosc_cut8",
+      "notes" : "Oscillators off, RES 10: cutoff per voice · 12×C3, 1.5 s on, every 2 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 0,
+        "dco_pwm" : 0,
+        "dco_sub" : 0,
+        "env_a" : 0,
+        "env_d" : 0,
+        "env_r" : 0,
+        "env_s" : 10,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : false,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : false,
+        "vca_level" : 5,
+        "vca_mode" : "GATE",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 8,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 10
+      },
+      "peak_dbfs" : [
+        -34.981962809428687,
+        -34.637179489706739
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        34,
+        23
+      ]
+    },
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 0.90000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 1.3
+        },
+        {
+          "note_off" : 48,
+          "t" : 2.2000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 2.6000000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 3.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 3.9000000000000004
+        },
+        {
+          "note_off" : 48,
+          "t" : 4.8000000000000007
+        },
+        {
+          "note_on" : 48,
+          "t" : 5.2000000000000002
+        },
+        {
+          "note_off" : 48,
+          "t" : 6.1000000000000005
+        },
+        {
+          "note_on" : 48,
+          "t" : 6.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 7.4000000000000004
+        },
+        {
+          "note_on" : 48,
+          "t" : 7.8000000000000007
+        },
+        {
+          "note_off" : 48,
+          "t" : 8.7000000000000011
+        },
+        {
+          "note_on" : 48,
+          "t" : 9.0999999999999996
+        },
+        {
+          "note_off" : 48,
+          "t" : 10
+        },
+        {
+          "note_on" : 48,
+          "t" : 10.4
+        },
+        {
+          "note_off" : 48,
+          "t" : 11.300000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 11.700000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 12.600000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 13
+        },
+        {
+          "note_off" : 48,
+          "t" : 13.9
+        },
+        {
+          "note_on" : 48,
+          "t" : 14.300000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.200000000000001
+        }
+      ],
+      "file" : "spread_saw_cut3.wav",
+      "group" : "spread",
+      "length_s" : 15.800000000000001,
+      "name" : "spread_saw_cut3",
+      "notes" : "Saw, RES 0: cutoff offset per voice · 12×C3, 0.9 s on, every 1.3 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 0,
+        "dco_pwm" : 0,
+        "dco_sub" : 0,
+        "env_a" : 0,
+        "env_d" : 0,
+        "env_r" : 0,
+        "env_s" : 10,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : false,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : true,
+        "vca_level" : 5,
+        "vca_mode" : "GATE",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 3,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 0
+      },
+      "peak_dbfs" : [
+        -49.24743334818573,
+        -49.425191722851068
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        50,
+        23
+      ]
+    },
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 0.90000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 1.3
+        },
+        {
+          "note_off" : 48,
+          "t" : 2.2000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 2.6000000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 3.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 3.9000000000000004
+        },
+        {
+          "note_off" : 48,
+          "t" : 4.8000000000000007
+        },
+        {
+          "note_on" : 48,
+          "t" : 5.2000000000000002
+        },
+        {
+          "note_off" : 48,
+          "t" : 6.1000000000000005
+        },
+        {
+          "note_on" : 48,
+          "t" : 6.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 7.4000000000000004
+        },
+        {
+          "note_on" : 48,
+          "t" : 7.8000000000000007
+        },
+        {
+          "note_off" : 48,
+          "t" : 8.7000000000000011
+        },
+        {
+          "note_on" : 48,
+          "t" : 9.0999999999999996
+        },
+        {
+          "note_off" : 48,
+          "t" : 10
+        },
+        {
+          "note_on" : 48,
+          "t" : 10.4
+        },
+        {
+          "note_off" : 48,
+          "t" : 11.300000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 11.700000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 12.600000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 13
+        },
+        {
+          "note_off" : 48,
+          "t" : 13.9
+        },
+        {
+          "note_on" : 48,
+          "t" : 14.300000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.200000000000001
+        }
+      ],
+      "file" : "spread_saw_cut4.5.wav",
+      "group" : "spread",
+      "length_s" : 15.800000000000001,
+      "name" : "spread_saw_cut4.5",
+      "notes" : "Saw, RES 0: cutoff offset per voice · 12×C3, 0.9 s on, every 1.3 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 0,
+        "dco_pwm" : 0,
+        "dco_sub" : 0,
+        "env_a" : 0,
+        "env_d" : 0,
+        "env_r" : 0,
+        "env_s" : 10,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : false,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : true,
+        "vca_level" : 5,
+        "vca_mode" : "GATE",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 4.5,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 0
+      },
+      "peak_dbfs" : [
+        -38.116610343493235,
+        -37.813449611586741
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        50,
+        23
+      ]
+    },
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 0.90000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 1.3
+        },
+        {
+          "note_off" : 48,
+          "t" : 2.2000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 2.6000000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 3.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 3.9000000000000004
+        },
+        {
+          "note_off" : 48,
+          "t" : 4.8000000000000007
+        },
+        {
+          "note_on" : 48,
+          "t" : 5.2000000000000002
+        },
+        {
+          "note_off" : 48,
+          "t" : 6.1000000000000005
+        },
+        {
+          "note_on" : 48,
+          "t" : 6.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 7.4000000000000004
+        },
+        {
+          "note_on" : 48,
+          "t" : 7.8000000000000007
+        },
+        {
+          "note_off" : 48,
+          "t" : 8.7000000000000011
+        },
+        {
+          "note_on" : 48,
+          "t" : 9.0999999999999996
+        },
+        {
+          "note_off" : 48,
+          "t" : 10
+        },
+        {
+          "note_on" : 48,
+          "t" : 10.4
+        },
+        {
+          "note_off" : 48,
+          "t" : 11.300000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 11.700000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 12.600000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 13
+        },
+        {
+          "note_off" : 48,
+          "t" : 13.9
+        },
+        {
+          "note_on" : 48,
+          "t" : 14.300000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.200000000000001
+        }
+      ],
+      "file" : "spread_saw_cut6.wav",
+      "group" : "spread",
+      "length_s" : 15.800000000000001,
+      "name" : "spread_saw_cut6",
+      "notes" : "Saw, RES 0: cutoff offset per voice · 12×C3, 0.9 s on, every 1.3 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 0,
+        "dco_pwm" : 0,
+        "dco_sub" : 0,
+        "env_a" : 0,
+        "env_d" : 0,
+        "env_r" : 0,
+        "env_s" : 10,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : false,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : true,
+        "vca_level" : 5,
+        "vca_mode" : "GATE",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 6,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 0
+      },
+      "peak_dbfs" : [
+        -35.393540589095451,
+        -35.072791211091861
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        50,
+        23
+      ]
+    },
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 1.2
+        },
+        {
+          "note_on" : 48,
+          "t" : 1.6000000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 2.7999999999999998
+        },
+        {
+          "note_on" : 48,
+          "t" : 3.2000000000000002
+        },
+        {
+          "note_off" : 48,
+          "t" : 4.4000000000000004
+        },
+        {
+          "note_on" : 48,
+          "t" : 4.8000000000000007
+        },
+        {
+          "note_off" : 48,
+          "t" : 6.0000000000000009
+        },
+        {
+          "note_on" : 48,
+          "t" : 6.4000000000000004
+        },
+        {
+          "note_off" : 48,
+          "t" : 7.6000000000000005
+        },
+        {
+          "note_on" : 48,
+          "t" : 8
+        },
+        {
+          "note_off" : 48,
+          "t" : 9.1999999999999993
+        },
+        {
+          "note_on" : 48,
+          "t" : 9.6000000000000014
+        },
+        {
+          "note_off" : 48,
+          "t" : 10.800000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 11.200000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 12.4
+        },
+        {
+          "note_on" : 48,
+          "t" : 12.800000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 14
+        },
+        {
+          "note_on" : 48,
+          "t" : 14.4
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.6
+        },
+        {
+          "note_on" : 48,
+          "t" : 16
+        },
+        {
+          "note_off" : 48,
+          "t" : 17.199999999999999
+        },
+        {
+          "note_on" : 48,
+          "t" : 17.600000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 18.800000000000001
+        }
+      ],
+      "file" : "spread_noise_cut5_res8.wav",
+      "group" : "spread",
+      "length_s" : 19.400000000000002,
+      "name" : "spread_noise_cut5_res8",
+      "notes" : "Noise, RES 8: resonance per voice · 12×C3, 1.2 s on, every 1.6 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 10,
+        "dco_pwm" : 0,
+        "dco_sub" : 0,
+        "env_a" : 0,
+        "env_d" : 0,
+        "env_r" : 0,
+        "env_s" : 10,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : false,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : false,
+        "vca_level" : 5,
+        "vca_mode" : "GATE",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 5,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 8
+      },
+      "peak_dbfs" : [
+        -35.634399225208234,
+        -35.312039841406019
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        34,
+        23
+      ]
+    },
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 0.90000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 1.3
+        },
+        {
+          "note_off" : 48,
+          "t" : 2.2000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 2.6000000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 3.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 3.9000000000000004
+        },
+        {
+          "note_off" : 48,
+          "t" : 4.8000000000000007
+        },
+        {
+          "note_on" : 48,
+          "t" : 5.2000000000000002
+        },
+        {
+          "note_off" : 48,
+          "t" : 6.1000000000000005
+        },
+        {
+          "note_on" : 48,
+          "t" : 6.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 7.4000000000000004
+        },
+        {
+          "note_on" : 48,
+          "t" : 7.8000000000000007
+        },
+        {
+          "note_off" : 48,
+          "t" : 8.7000000000000011
+        },
+        {
+          "note_on" : 48,
+          "t" : 9.0999999999999996
+        },
+        {
+          "note_off" : 48,
+          "t" : 10
+        },
+        {
+          "note_on" : 48,
+          "t" : 10.4
+        },
+        {
+          "note_off" : 48,
+          "t" : 11.300000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 11.700000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 12.600000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 13
+        },
+        {
+          "note_off" : 48,
+          "t" : 13.9
+        },
+        {
+          "note_on" : 48,
+          "t" : 14.300000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.200000000000001
+        }
+      ],
+      "file" : "spread_saw_open.wav",
+      "group" : "spread",
+      "length_s" : 15.800000000000001,
+      "name" : "spread_saw_open",
+      "notes" : "Saw, filter open: level and pitch per voice · 12×C3, 0.9 s on, every 1.3 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 0,
+        "dco_pwm" : 0,
+        "dco_sub" : 0,
+        "env_a" : 0,
+        "env_d" : 0,
+        "env_r" : 0,
+        "env_s" : 10,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : false,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : true,
+        "vca_level" : 5,
+        "vca_mode" : "GATE",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 10,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 0
+      },
+      "peak_dbfs" : [
+        -34.450828965729045,
+        -34.113545389405473
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        50,
+        23
+      ]
+    },
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 0.90000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 1.3
+        },
+        {
+          "note_off" : 48,
+          "t" : 2.2000000000000002
+        },
+        {
+          "note_on" : 48,
+          "t" : 2.6000000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 3.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 3.9000000000000004
+        },
+        {
+          "note_off" : 48,
+          "t" : 4.8000000000000007
+        },
+        {
+          "note_on" : 48,
+          "t" : 5.2000000000000002
+        },
+        {
+          "note_off" : 48,
+          "t" : 6.1000000000000005
+        },
+        {
+          "note_on" : 48,
+          "t" : 6.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 7.4000000000000004
+        },
+        {
+          "note_on" : 48,
+          "t" : 7.8000000000000007
+        },
+        {
+          "note_off" : 48,
+          "t" : 8.7000000000000011
+        },
+        {
+          "note_on" : 48,
+          "t" : 9.0999999999999996
+        },
+        {
+          "note_off" : 48,
+          "t" : 10
+        },
+        {
+          "note_on" : 48,
+          "t" : 10.4
+        },
+        {
+          "note_off" : 48,
+          "t" : 11.300000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 11.700000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 12.600000000000001
+        },
+        {
+          "note_on" : 48,
+          "t" : 13
+        },
+        {
+          "note_off" : 48,
+          "t" : 13.9
+        },
+        {
+          "note_on" : 48,
+          "t" : 14.300000000000001
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.200000000000001
+        }
+      ],
+      "file" : "spread_pulse_pwm5.wav",
+      "group" : "spread",
+      "length_s" : 15.800000000000001,
+      "name" : "spread_pulse_pwm5",
+      "notes" : "Pulse, PWM MAN 5: pulse width per voice · 12×C3, 0.9 s on, every 1.3 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 0,
+        "dco_pwm" : 5,
+        "dco_sub" : 0,
+        "env_a" : 0,
+        "env_d" : 0,
+        "env_r" : 0,
+        "env_s" : 10,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : true,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : false,
+        "vca_level" : 5,
+        "vca_mode" : "GATE",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 10,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 0
+      },
+      "peak_dbfs" : [
+        -32.656996846681416,
+        -32.335866724124251
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        42,
+        23
+      ]
+    },
+    {
+      "events" : [
+        {
+          "note_on" : 48,
+          "t" : 0
+        },
+        {
+          "note_off" : 48,
+          "t" : 1.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 3.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 5
+        },
+        {
+          "note_on" : 48,
+          "t" : 7
+        },
+        {
+          "note_off" : 48,
+          "t" : 8.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 10.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 12
+        },
+        {
+          "note_on" : 48,
+          "t" : 14
+        },
+        {
+          "note_off" : 48,
+          "t" : 15.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 17.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 19
+        },
+        {
+          "note_on" : 48,
+          "t" : 21
+        },
+        {
+          "note_off" : 48,
+          "t" : 22.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 24.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 26
+        },
+        {
+          "note_on" : 48,
+          "t" : 28
+        },
+        {
+          "note_off" : 48,
+          "t" : 29.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 31.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 33
+        },
+        {
+          "note_on" : 48,
+          "t" : 35
+        },
+        {
+          "note_off" : 48,
+          "t" : 36.5
+        },
+        {
+          "note_on" : 48,
+          "t" : 38.5
+        },
+        {
+          "note_off" : 48,
+          "t" : 40
+        }
+      ],
+      "file" : "spread_env.wav",
+      "group" : "spread",
+      "length_s" : 42,
+      "name" : "spread_env",
+      "notes" : "VCA ENV, A3 D5 S4 R4: envelope per voice · 12×C3, 1.5 s on, every 3.5 s",
+      "panel" : {
+        "chorus" : "off",
+        "dco_lfo" : 0,
+        "dco_noise" : 0,
+        "dco_pwm" : 0,
+        "dco_sub" : 0,
+        "env_a" : 3,
+        "env_d" : 5,
+        "env_r" : 4,
+        "env_s" : 4,
+        "hpf" : 1,
+        "lfo_delay" : 0,
+        "lfo_rate" : 5,
+        "pulse" : false,
+        "pwm_source" : "MAN",
+        "range" : "8'",
+        "saw" : true,
+        "vca_level" : 5,
+        "vca_mode" : "ENV",
+        "vcf_env" : 0,
+        "vcf_env_polarity" : "+",
+        "vcf_freq" : 10,
+        "vcf_kybd" : 0,
+        "vcf_lfo" : 0,
+        "vcf_res" : 0
+      },
+      "peak_dbfs" : [
+        -34.946820724770902,
+        -34.620720852729093
+      ],
+      "preroll_s" : 0.29999999999999999,
+      "switch_bytes" : [
+        50,
+        19
+      ]
+    }
+  ],
+  "sample_rate" : 48000
+}

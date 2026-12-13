@@ -2,8 +2,8 @@
 
 ## Unreleased
 
-- measure-rig: new `spread` command records each of the six voices separately (POLY 1, 10 recordings, ~5 min).
-- `tools/analyze_spread.py`: per-voice cutoff, level, pitch, resonance, pulse width and envelope offsets, saved as `spread.json`.
+- measure-rig: new `spread` command records each of the six voices separately (POLY 1, 7 recordings, ~7 min): stack keys 1, 1+2 … 1–6, let go of all but the last key, record that voice alone (Shalako's method). The first version repeated C3, which the 106 always plays on the same voice.
+- `tools/analyze_spread.py`: per-voice cutoff, level, pitch, resonance, pulse width and envelope offsets, with the filter's settling drift removed, saved as `spread.json`.
 
 ## 0.1.0 — 2026-11-17 (first public release)
 

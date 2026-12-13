@@ -583,14 +583,15 @@ func runTests(_ o: Options) throws {
 /// Voice spread: every voice measured separately. Needs Poly 1, which SysEx can't set.
 func spread(_ o: Options) throws {
     try record(TestPlan.spread(), o, title: "SPREAD", folder: "spread",
-               extra: ["poly_mode": "Poly 1", "notes_per_recording": TestPlan.spreadNotes]) {
+               extra: ["poly_mode": "Poly 1", "keys": TestPlan.spreadKeys, "laps": TestPlan.spreadLaps, "stack_gap_s": TestPlan.stackGap, "stack_settle_s": TestPlan.stackSettle]) {
         physicalSetupReminder(o)
-        print("\nSPREAD needs POLY 1: the 106 then hands each new note to the next voice.")
+        print("\nSPREAD needs POLY 1.")
         while !Console.yes("Is the POLY 1 button lit?") {
             print("  Press POLY 1 on the 106, then answer again.")
         }
-        print("  Each recording plays C3 twelve times (every voice twice), so the first note")
-        print("  of every recording is the same voice. Analyse afterwards with:")
+        print("  Each step holds keys 1, 1+2 … up to 1–6 one after another, lets go of all but the")
+        print("  last key and records that voice alone. Don't play anything while it runs.")
+        print("  Analyse afterwards with:")
         print("    python3 tools/analyze_spread.py <the spread_... folder>")
     }
 }
@@ -738,7 +739,7 @@ func help() {
       voices     Plays one note 12 times and measures each voice (finds a weak or dead voice)
       level      Plays the loudest test sound so you can set the interface gain
       run        Records the full test plan (~10 min) to WAV files + manifest.json
-      spread     Records each voice separately (~5 min, needs POLY 1): voice-to-voice differences
+      spread     Records each voice separately (~7 min, needs POLY 1): voice-to-voice differences
       patches    Copies your own patches as you select them on the 106
 
     Options:

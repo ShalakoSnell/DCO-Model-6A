@@ -222,39 +222,49 @@ enum TestPlan {
 
     // MARK: Voice spread (`measure-rig spread`, needs Poly 1)
 
-    /// Notes per spread recording: two laps of the six voices. Every recording plays a multiple
-    /// of six, so the first note of each one lands on the same voice and voices line up across files.
-    static let spreadNotes = 12
+    /// Shalako's method: for step n, hold keys 1…n one after another (each new key has to take a
+    /// voice the held keys aren't using), then let go of keys 1…n-1 and record key n on its own.
+    /// Steps 1…6 so each step's last key lands on the next free voice. Repeated `spreadLaps` times
+    /// so the analyser can check each step got the same voice every lap.
+    /// (Repeating one key doesn't work: the 106 gives a repeated key the same voice, 2026-12-13.)
+    static let spreadKeys = [48, 50, 52, 54, 56, 58] // C3 D3 E3 F#3 G#3 A#3
+    static let spreadLaps = 3
+    /// Gap between adding each held key, and settle time before letting the others go.
+    static let stackGap = 0.15
+    static let stackSettle = 0.25
 
-    /// The same note `spreadNotes` times, one voice each in Poly 1.
-    static func laps(on seconds: Double, every spacing: Double, note: Int = C3) -> [(Double, RigTest.Event)] {
-        (0..<spreadNotes).flatMap { hold(note, for: seconds, at: Double($0) * spacing) }
+    /// The stacked steps; returns the events and the total length.
+    static func stackLaps(on seconds: Double, gap: Double) -> (events: [(Double, RigTest.Event)], length: Double) {
+        var e: [(Double, RigTest.Event)] = []
+        var t = 0.0
+        for i in 0..<(spreadKeys.count * spreadLaps) {
+            let n = i % spreadKeys.count
+            for k in 0...n { e.append((t + Double(k) * stackGap, .noteOn(spreadKeys[k]))) }
+            let solo = t + Double(n) * stackGap + stackSettle
+            for k in 0..<n { e.append((solo, .noteOff(spreadKeys[k]))) }
+            e.append((solo + seconds, .noteOff(spreadKeys[n])))
+            t = solo + seconds + gap
+        }
+        return (e, t)
     }
 
     static func spread() -> [RigTest] {
         var t: [RigTest] = []
         let home = Panel.home
-        func add(_ name: String, _ panel: Panel, hold on: Double, every spacing: Double, tail: Double = 0.6, _ notes: String) {
-            let length = Double(spreadNotes - 1) * spacing + on + tail
-            t.append(RigTest(name: name, group: "spread", panel: panel,
-                             events: laps(on: on, every: spacing), length: length,
-                             notes: notes + " · \(spreadNotes)×C3, \(fmt(on)) s on, every \(fmt(spacing)) s"))
+        let keyNames = spreadKeys.map(noteName).joined(separator: " ")
+        func add(_ name: String, _ panel: Panel, hold on: Double, gap: Double = 0.5, _ notes: String) {
+            let (events, length) = stackLaps(on: on, gap: gap)
+            t.append(RigTest(name: name, group: "spread", panel: panel, events: events, length: length,
+                             notes: notes + " · keys \(keyNames) stacked 1, 1+2 … 1–6, last key held alone \(fmt(on)) s, ×\(spreadLaps) laps"))
         }
 
-        // Self-oscillation: a pure sine at the cutoff, so each voice's cutoff is read directly in Hz.
+        // Self-oscillation (VCF KYBD 0, so the key doesn't move it): a pure sine at each voice's cutoff.
         for cut in [4.0, 6, 8] {
             var p = home
             p.saw = false
             p[.vcfFreq] = cut
             p[.vcfRes] = 10
-            add("spread_selfosc_cut\(fmt(cut))", p, hold: 1.5, every: 2.0, "Oscillators off, RES 10: cutoff per voice")
-        }
-
-        // Saw through a closed filter: harmonics above the cutoff show each voice's cutoff offset.
-        for cut in [3.0, 4.5, 6] {
-            var p = home
-            p[.vcfFreq] = cut
-            add("spread_saw_cut\(fmt(cut))", p, hold: 0.9, every: 1.3, "Saw, RES 0: cutoff offset per voice")
+            add("spread_selfosc_cut\(fmt(cut))", p, hold: 1.5, "Oscillators off, RES 10: cutoff per voice")
         }
 
         // Noise into a resonant filter: resonance peak height per voice.
@@ -264,21 +274,22 @@ enum TestPlan {
             p[.dcoNoise] = 10
             p[.vcfFreq] = 5
             p[.vcfRes] = 8
-            add("spread_noise_cut5_res8", p, hold: 1.2, every: 1.6, "Noise, RES 8: resonance per voice")
+            add("spread_noise_cut5_res8", p, hold: 2.0, "Noise, RES 8: resonance per voice")
         }
 
-        // Open filter: output level, pitch and wave shape per voice.
-        add("spread_saw_open", home, hold: 0.9, every: 1.3, "Saw, filter open: level and pitch per voice")
+        // Open filter: output level and wave shape per voice.
+        add("spread_saw_open", home, hold: 1.0, "Saw, filter open: level per voice")
         do {
             var p = home
             p.saw = false
             p.pulse = true
             p.pwmManual = true
             p[.dcoPwm] = 5
-            add("spread_pulse_pwm5", p, hold: 0.9, every: 1.3, "Pulse, PWM MAN 5: pulse width per voice")
+            add("spread_pulse_pwm5", p, hold: 1.0, "Pulse, PWM MAN 5: pulse width per voice")
         }
 
-        // VCA in ENV mode: envelope shape and level per voice.
+        // VCA in ENV mode: the stacked keys' attacks overlap, so this measures sustain level and release
+        // per voice. The other keys' release tails (R4) die away before the measured part.
         do {
             var p = home
             p.vcaGate = false
@@ -286,7 +297,7 @@ enum TestPlan {
             p[.envD] = 5
             p[.envS] = 4
             p[.envR] = 4
-            add("spread_env", p, hold: 1.5, every: 3.5, tail: 2.0, "VCA ENV, A3 D5 S4 R4: envelope per voice")
+            add("spread_env", p, hold: 3.0, gap: 2.5, "VCA ENV, A3 D5 S4 R4: sustain and release per voice")
         }
         return t
     }

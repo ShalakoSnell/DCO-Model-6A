@@ -135,18 +135,18 @@ swift run -c release measure-rig recheck    # ~3 min: filter sweep + polarity sw
 swift run -c release measure-rig voices     # plays C3 x12 and measures each of the six voices
 swift run -c release measure-rig level      # set the interface gain (peaks -10 to -4 dBFS)
 swift run -c release measure-rig run        # the full test plan: 95 recordings, ~10 minutes, hands off
-swift run -c release measure-rig spread     # voice-to-voice differences: 10 recordings, ~5 minutes, needs POLY 1
+swift run -c release measure-rig spread     # voice-to-voice differences: 7 recordings, ~7 minutes, needs POLY 1
 swift run -c release measure-rig patches    # optional: copy your own patches by selecting them
 ```
 Run one part of the plan: `measure-rig run --only filter` (groups: filter, chorus, osc, env, hpf, voices, lfo). Everything is saved under `./Recordings`.
 
-**Voice spread.** Each of the 106's six voices has its own filter and VCA chip, so they differ slightly. `spread` measures each one: press **POLY 1** first (it can't be set over SysEx), so every new note goes to the next voice. Each recording plays C3 twelve times, two laps of the voices, and covers self-oscillation at three cutoffs, a saw through a closed filter, noise into resonance, an open saw, a pulse wave and the envelope. Then analyse it (needs `pip3 install numpy scipy`):
+**Voice spread.** Each of the 106's six voices has its own filter and VCA chip, so they differ slightly. `spread` measures each one. Press **POLY 1** first (it can't be set over SysEx). The 106 gives a repeated key the same voice, so the rig stacks keys: it holds C3, then C3+D3, and so on up to all six keys (C3 D3 E3 F#3 G#3 A#3), adding one key at a time. Each new key has to take a voice the held keys aren't using. It then lets go of all but the last key and records that voice alone. Six steps reach six voices, and it goes round three times so the analyser can check each step got the same voice every time. The recordings cover self-oscillation at three cutoffs, noise into resonance, an open saw, a pulse wave and the envelope's sustain and release. Then analyse them (needs `pip3 install numpy scipy`):
 
 ```bash
 python3 tools/analyze_spread.py Recordings/spread_<date>
 ```
 
-It prints each voice's cutoff, level, pitch, resonance, pulse width and envelope as offsets from the average voice and saves `spread.json` next to the recordings. Voices are named A–F in playing order, not by voice board. If the two laps don't agree on which voice is which, it warns that POLY 1 probably wasn't on.
+It prints each voice's cutoff, level, pitch, resonance, pulse width, sustain level and release time as offsets from the average voice and saves `spread.json` next to the recordings. Voices are named by the key that reached them (C3 = step 1 … A#3 = step 6), not by voice board. The filter keeps settling for tens of seconds after a change, so that drift is fitted and removed before the voices are compared.
 
 You only touch what the tool asks you to. If `verify` reports failures, don't record yet: the `verify_...json` file holds the raw bytes your 106 sent, which is what's needed to correct the switch layout. Attach it to a GitHub issue.
 
