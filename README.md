@@ -104,6 +104,7 @@ make demo   # renders demo.wav with every preset and prints a CPU benchmark
 - LFO with delayed fade-in.
 - BBD-style stereo chorus: modes I, II and I+II, with its filtering and a touch of hiss.
 - "Analog" control: per-voice tuning tolerance, slow pitch drift and filter spread.
+- **Voice spread (Eco and Real):** each of the six voices has the filter of one of the reference 106's six voices, as measured: cutoff about 2.5 semitones apart from brightest to darkest (with each voice's own scale error), resonance about 3 dB apart, self-oscillation level about 4.4 dB apart. At the default Analog setting (0.4) the spread is exactly as measured; 0 makes all voices identical, 1.0 is 2.5x. As on the 106, a repeated key comes back on the same voice, so a repeated note keeps its colour. Re-rendering the measurement session through the engine reproduces the hardware's per-voice cutoffs to within about 1 cent and levels to within 0.3 dB.
 - 6 voices, round-robin allocation like the hardware, sustain pedal, retrigger on the same note.
 
 ## Layout
@@ -136,6 +137,7 @@ swift run -c release measure-rig voices     # plays C3 x12 and measures each of 
 swift run -c release measure-rig level      # set the interface gain (peaks -10 to -4 dBFS)
 swift run -c release measure-rig run        # the full test plan: 95 recordings, ~10 minutes, hands off
 swift run -c release measure-rig spread     # voice-to-voice differences: 7 recordings, ~7 minutes, needs POLY 1
+swift run -c release measure-rig leftovers  # sustain curve, LFO depths, low-cutoff filter: 8 recordings, ~3 minutes
 swift run -c release measure-rig patches    # optional: copy your own patches by selecting them
 ```
 Run one part of the plan: `measure-rig run --only filter` (groups: filter, chorus, osc, env, hpf, voices, lfo). Everything is saved under `./Recordings`.
@@ -147,6 +149,8 @@ python3 tools/analyze_spread.py Recordings/spread_<date>
 ```
 
 It prints each voice's cutoff, level, pitch, resonance, pulse width, sustain level and release time as offsets from the average voice and saves `spread.json` next to the recordings. Voices are named by the key that reached them (C3 = step 1 … A#3 = step 6), not by voice board. The filter keeps settling for tens of seconds after a change, so that drift is fitted and removed before the voices are compared.
+
+**Leftovers.** `leftovers` records the last things the model guessed rather than measured: the level at each SUSTAIN setting, how far VCF LFO moves the cutoff, how wide the LFO swings the pulse width, and two low-cutoff filter details (how fast self-oscillation starts, and resonance strength). Analyse with `python3 tools/analyze_leftovers.py Recordings/leftovers_<date>`. To compare with the engine, `tools/render_spread.py` re-renders any session folder through `render_script`.
 
 You only touch what the tool asks you to. If `verify` reports failures, don't record yet: the `verify_...json` file holds the raw bytes your 106 sent, which is what's needed to correct the switch layout. Attach it to a GitHub issue.
 

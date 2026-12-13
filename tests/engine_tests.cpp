@@ -243,6 +243,33 @@ int main() {
         CHECK(L == L2, "extras at default are bit-identical to extras off");
     }
 
+    {
+        // 17. Measured voice spread: each voice's self-oscillation sits at its own measured cutoff,
+        // and a repeated key comes back on the same voice (like the reference hardware).
+        auto selfOsc = [&](Synth& s, int note) {
+            s.noteOn(note, 100); render(s, L, R, 0.8f); const double f = measureFreq(L, 20000);
+            s.noteOff(note); render(s, L, R, 0.3f); return f;
+        };
+        Synth s(FS, 6, Quality::Real);
+        cleanPatch(s);
+        s.setParam(P::DcoSaw, 0); s.setParam(P::VcfKybd, 0); s.setParam(P::VcfRes, 1.0f); s.setParam(P::VcfFreq, 0.6f);
+        s.setParam(P::VcaMode, 1); s.setParam(P::Analog, 0.4f);  // default: the measured unit's spread
+        const double first = selfOsc(s, 48), again = selfOsc(s, 48);
+        CHECK(std::fabs(1200.0 * std::log2(again / first)) < 5.0, "repeated key, same voice: %.1f then %.1f Hz", first, again);
+        // Stack two keys so the second must take another voice, then hear it alone.
+        s.noteOn(48, 100); render(s, L, R, 0.05f); s.noteOn(50, 100); render(s, L, R, 0.05f); s.noteOff(48);
+        render(s, L, R, 0.8f); const double other = measureFreq(L, 20000);
+        s.noteOff(50); render(s, L, R, 0.3f);
+        const double gap = 1200.0 * std::log2(first / other);
+        CHECK(std::fabs(gap) > 50.0, "two voices differ like the measured unit: %.0f cents apart", gap);
+
+        Synth b(FS, 6, Quality::Basic);
+        cleanPatch(b);
+        b.setParam(P::Analog, 0.0f);
+        b.noteOn(60, 100); render(b, L, R, 0.2f);
+        CHECK(b.activeVoices() == 1, "Basic keeps its original voice handling");
+    }
+
     std::printf("\n%s (%d failure%s)\n", failures ? "FAILED" : "ALL PASSED", failures, failures == 1 ? "" : "s");
     return failures ? 1 : 0;
 }

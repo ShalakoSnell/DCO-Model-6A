@@ -81,7 +81,7 @@ inline constexpr std::array<ParamInfo, kNumParams> kParams = {{
     {"EnvS",       0, 0.60f, 79, "Sustain level"},
     {"EnvR",       0, 0.45f, 72, "Release 1.5 ms-12 s"},
     {"Chorus",     4, 2.0f,  28, "Chorus: 0=off 1=I 2=II 3=I+II"},
-    {"Analog",     0, 0.40f, 29, "Analog character: drift and voice spread"},
+    {"Analog",     0, 0.40f, 29, "Analog character: drift and voice spread (0.4 = the measured unit)"},
     {"Volume",     0, 0.80f,  7, "Master volume"},
     {"Env2A",      0, 0.10f, -1, "ENV 2 attack"},
     {"Env2D",      0, 0.50f, -1, "ENV 2 decay"},

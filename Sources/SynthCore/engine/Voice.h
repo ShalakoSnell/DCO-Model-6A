@@ -43,7 +43,8 @@ struct BlockCtx {
     // Model switches (Basic = the original, unmeasured model; otherwise the measured model).
     bool basic = false;
     float pwScale = 0.6f;         // pulse width = 0.5 - pwScale * PWM
-    float cutoffTolScale = 0.1f;  // per-voice cutoff spread (octaves at Analog 1)
+    float cutoffTolScale = 0.1f;  // per-voice cutoff spread (octaves at Analog 1), Basic only
+    float cutoffDrift = 0.05f;    // slow random cutoff drift (octaves at Analog 1)
     float drive = 0.35f;          // filter input drive
     float kMax = 4.07f;           // resonance cap (self-oscillation level)
     float resSlope = 0.06f;       // resonance boost per octave below ~1.9 kHz
@@ -138,6 +139,12 @@ public:
         if (stage2_ != Stage::Idle) stage2_ = Stage::Release;
     }
     void setSustained() { sustained_ = true; }
+
+    /// Measured filter-chip trims for this voice (see VoiceTrims.h); zero = an ideal voice.
+    void setTrims(float octOffset, float slope, float kScale, float selfOscDb) {
+        trimOct_ = octOffset; trimSlope_ = slope; trimK_ = kScale; trimLevelDb_ = selfOscDb;
+    }
+    static constexpr float kTrimRefOct = 10.9f;   // octave the cutoff trims are referenced to (~1.9 kHz)
 
     bool active() const { return active_; }
     bool gate() const { return gate_; }
@@ -269,11 +276,24 @@ public:
         const bool basic = c.basic;
         const float sus = c.sustain;
 
+        // Per-voice spread. Basic: random tolerances. Measured models: this voice's filter chip as
+        // measured on the reference unit (cutoff offset + slope, resonance), at full size when
+        // Analog is at its default 0.4.
+        const float spread = c.basic ? 0.0f : c.analog / 0.4f;
+        const float tolOct = c.basic ? cutoffTol_ * c.cutoffTolScale : 0.0f;
         const float baseOct = c.cutoffOct + c.lfoOct * lfoV
                             + c.kybd * static_cast<float>(note_ - 60) / 12.0f
-                            + c.analog * (cutoffTol_ * c.cutoffTolScale + drift_ * 0.05f);  // per-voice spread (provisional until measured in Poly 1)
-        const float k = mods ? std::max(0.0f, c.resK + mRes) : c.resK;
-        const float driveInv = 1.0f / c.drive;
+                            + c.analog * (tolOct + drift_ * c.cutoffDrift) + spread * trimOct_;
+        const float slope = spread * trimSlope_;
+        const float kRaw = mods ? std::max(0.0f, c.resK + mRes) : c.resK;
+        // Resonance trim (measured at RES 8), faded out towards the top so every voice still
+        // self-oscillates at RES 10; its level there is set by trimLevelDb_ instead.
+        const float kFade = std::min(1.0f, std::max(0.0f, (c.kMax - kRaw) / 0.67f));
+        const float k = kRaw * (1.0f + spread * trimK_ * kFade);
+        const float kMax = c.kMax;
+        // Self-oscillation level: set by where the loop saturates, so scale the saturation point.
+        const float driveV = c.drive * std::exp(-0.115129f * spread * trimLevelDb_);  // 10^(-dB/20)
+        const float driveInvV = 1.0f / driveV;
         const bool useSaw = c.sawLvl != 0.0f, usePulse = c.pulseLvl != 0.0f;
         const bool useSub = c.subLvl != 0.0f, useNoise = c.noiseLvl != 0.0f;
         const float gateTarget = gate_ ? 1.0f : 0.0f;
@@ -350,10 +370,11 @@ public:
             // ---- VCF: zero-delay-feedback 4-pole ladder, saturating input ----
             float octRaw = baseOct + c.envOct * envF;
             if (mods) octRaw += cutS + cutE1 * env_ + cutE2 * env2_;
+            octRaw += slope * (octRaw - kTrimRefOct);  // this voice's cutoff scale error
             const float oct = std::min(std::max(octRaw, c.gMinOct), c.gMaxOct);
             // Measured: the reference hardware's resonance gets ~6% stronger per octave as the cutoff goes down.
             // Capped at the top setting so self-oscillation stays level across the range (also measured).
-            const float kEff = std::min(c.kMax, k * std::min(1.35f, std::max(1.0f, 1.0f + c.resSlope * (10.9f - oct))));
+            const float kEff = std::min(kMax, k * std::min(1.35f, std::max(1.0f, 1.0f + c.resSlope * (10.9f - oct))));
             const float fi = (oct - c.gMinOct) * c.gStepsPerOct;
             const int ii = static_cast<int>(fi);
             const float G = c.gTable[ii] + (fi - static_cast<float>(ii)) * (c.gTable[ii + 1] - c.gTable[ii]);
@@ -363,7 +384,7 @@ public:
             // Tiny thermal noise so the filter can self-oscillate with all oscillators off, like the circuit.
             float u = (x + c.thermal * thermalRng_.bipolar() - kEff * sigma) / (1.0f + kEff * G4);
             // Gentle saturation: the reference hardware compresses a full saw+pulse+sub mix by only ~0.6 dB.
-            u = softClip(u * c.drive) * driveInv;
+            u = softClip(u * driveV) * driveInvV;
             float y = u;
             for (int p = 0; p < 4; ++p) {
                 const float v = (y - s_[p]) * G;
@@ -460,6 +481,7 @@ private:
     float s_[4] = {0, 0, 0, 0};
 
     float pitchTol_ = 0, cutoffTol_ = 0, envTol_ = 0;
+    float trimOct_ = 0, trimSlope_ = 0, trimK_ = 0, trimLevelDb_ = 0;
     float drift_ = 0, driftTarget_ = 0, driftTimer_ = 0;
 };
 

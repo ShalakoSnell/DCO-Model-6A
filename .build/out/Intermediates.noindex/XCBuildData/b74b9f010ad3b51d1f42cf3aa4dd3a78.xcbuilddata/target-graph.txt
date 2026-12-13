@@ -1,2 +1,0 @@
-Target dependency graph (1 target)
-Target 'measure-rig-product' in project 'DCOModel6A' (no dependencies)

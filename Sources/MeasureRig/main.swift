@@ -596,6 +596,15 @@ func spread(_ o: Options) throws {
     }
 }
 
+/// The last measurements, all in one session: sustain curve, VCF LFO depth, LFO PWM depth,
+/// and the two known filter gaps at low cutoff.
+func leftovers(_ o: Options) throws {
+    try record(TestPlan.leftovers(), o, title: "LEFTOVERS", folder: "leftovers") {
+        physicalSetupReminder(o)
+        print("  Any poly mode is fine for this one. Don't play anything while it runs.")
+    }
+}
+
 /// Records a list of tests to WAV files plus manifest.json in a new timestamped folder.
 func record(_ tests: [RigTest], _ o: Options, title: String, folder: String,
             extra: [String: Any] = [:], setup: () -> Void) throws {
@@ -740,6 +749,7 @@ func help() {
       level      Plays the loudest test sound so you can set the interface gain
       run        Records the full test plan (~10 min) to WAV files + manifest.json
       spread     Records each voice separately (~7 min, needs POLY 1): voice-to-voice differences
+      leftovers  The last measurements (~2 min): sustain curve, LFO depths, low-cutoff filter
       patches    Copies your own patches as you select them on the 106
 
     Options:
@@ -775,6 +785,7 @@ do {
     case "level": try level(o)
     case "run": try runTests(o)
     case "spread": try spread(o)
+    case "leftovers": try leftovers(o)
     case "patches": try patches(o)
     default: help()
     }

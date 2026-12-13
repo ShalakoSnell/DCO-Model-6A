@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 #include "Synth.h"
+#include "VoiceTrims.h"
 #include <algorithm>
 #include <cmath>
 
@@ -61,6 +62,9 @@ void Synth::applyQuality() {
     c.basic = basic;
     c.pwScale = basic ? 0.45f : 0.6f;
     c.cutoffTolScale = basic ? 0.2f : 0.1f;
+    // Measured: one voice's cutoff wandered under 3 cents over two minutes, so the slow random
+    // drift is much smaller in the measured models than in the original.
+    c.cutoffDrift = basic ? 0.05f : 0.004f;
     c.drive = basic ? 1.0f : 0.35f;
     c.kMax = basic ? 99.0f : 4.07f;
     c.resSlope = basic ? 0.0f : 0.06f;
@@ -70,6 +74,12 @@ void Synth::applyQuality() {
     chorus2x_.setModel(ChorusModel::measured());
     for (auto& m : memo_) m = Memo();   // curves differ between models
     hpfMode_ = -1;                      // HPF corner differs too
+    // Measured models: each voice gets one of the reference unit's measured filter chips.
+    for (int i = 0; i < kMaxVoices; ++i) {
+        const VoiceTrim& t = kMeasuredVoiceTrims[i % kNumMeasuredVoices];
+        if (basic) voices_[i].setTrims(0.0f, 0.0f, 0.0f, 0.0f);
+        else voices_[i].setTrims(t.octOffset, t.slope, t.kScale, t.selfOscDb);
+    }
     buildFilterTable();
 }
 
@@ -97,9 +107,15 @@ void Synth::noteOn(int note, int velocity) {
         Voice& v = voices_[i];
         if (v.active() && v.note() == note) { v.noteOn(note, noteCounter_, velocity); return; }
     }
-    // Next free voice in round-robin order (like the hardware's voice cycling).
     int chosen = -1;
-    for (int j = 0; j < numVoices_; ++j) {
+    // Measured models: a key goes back to the free voice that last played it (measured: the
+    // reference hardware gives a repeated key the same voice, even in Poly 1). Voices sound
+    // different, so this keeps a repeated note's colour the same.
+    if (quality_ != Quality::Basic)
+        for (int i = 0; i < numVoices_; ++i)
+            if (!voices_[i].active() && voices_[i].note() == note && voices_[i].order() > 0) { chosen = i; break; }
+    // Otherwise the next free voice in round-robin order.
+    for (int j = 0; j < numVoices_ && chosen < 0; ++j) {
         const int i = (nextVoice_ + j) % numVoices_;
         if (!voices_[i].active()) { chosen = i; break; }
     }

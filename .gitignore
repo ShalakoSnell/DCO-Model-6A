@@ -1,0 +1,8 @@
+.build/
+Recordings/
+.DS_Store
+spread-changes/
+plugin/build/
+plugin/vst3sdk/
+__pycache__/
+*.zip

@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Engine (Eco and Real): measured voice spread. Each voice gets one of the reference 106's six measured filter chips: cutoff offset and scale error, resonance and self-oscillation level (`VoiceTrims.h`). Full size at the default Analog 0.4. Basic is unchanged (bit-identical).
+- Engine (Eco and Real): a repeated key goes back to the free voice that last played it, as measured on the 106, so a repeated note keeps its voice's colour.
+- Engine (Eco and Real): slow random cutoff drift reduced to match the hardware (one voice wandered under 3 cents over two minutes).
+- measure-rig: new `leftovers` command (~3 min): sustain curve, VCF LFO depth, LFO PWM depth, self-oscillation start-up and resonance at low cutoff. `tools/analyze_leftovers.py` reads it.
+- `tools/render_spread.py`: re-renders a measure-rig session (including slider moves) through the engine so `analyze_spread.py` can compare engine and hardware.
 - measure-rig: new `spread` command records each of the six voices separately (POLY 1, 7 recordings, ~7 min): stack keys 1, 1+2 … 1–6, let go of all but the last key, record that voice alone (Shalako's method). The first version repeated C3, which the 106 always plays on the same voice.
 - `tools/analyze_spread.py`: per-voice cutoff, level, pitch, resonance, pulse width and envelope offsets, with the filter's settling drift removed, saved as `spread.json`.
 

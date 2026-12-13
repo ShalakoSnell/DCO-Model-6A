@@ -302,6 +302,80 @@ enum TestPlan {
         return t
     }
 
+    // MARK: Leftovers (`measure-rig leftovers`): the last measurements, in one session
+
+    /// One held note with a slider stepped through `values`, `every` seconds apart.
+    private static func sweep(_ s: S, _ values: [Double], every step: Double, note: Int = C3)
+        -> (events: [(Double, RigTest.Event)], length: Double) {
+        var e: [(Double, RigTest.Event)] = [(0, .slider(s, values[0])), (0.2, .noteOn(note))]
+        for (i, v) in values.enumerated().dropFirst() { e.append((0.2 + Double(i) * step, .slider(s, v))) }
+        let off = 0.2 + Double(values.count) * step
+        e.append((off, .noteOff(note)))
+        return (e, off + 0.6)
+    }
+
+    static func leftovers() -> [RigTest] {
+        var t: [RigTest] = []
+        let home = Panel.home
+        let depths: [Double] = [0, 2, 4, 6, 8, 10]
+
+        // 1. Sustain curve: VCA in ENV mode, sustain stepped 10 -> 0 on one held note.
+        //    Why: the level at each SUSTAIN setting hasn't been measured; the engine guesses the curve.
+        do {
+            var p = home
+            p.vcaGate = false
+            p[.envA] = 0; p[.envD] = 0; p[.envR] = 2
+            let (e, len) = sweep(.envS, [10, 9, 8, 7, 6, 5, 4, 3, 2, 1, 0], every: 1.0)
+            t.append(RigTest(name: "left_sustain_curve", group: "left", panel: p, events: e, length: len,
+                             notes: "Saw, VCA ENV, A0 D0, SUSTAIN 10 down to 0, 1 s each"))
+        }
+
+        // 2. VCF LFO depth: the filter self-oscillates (oscillators off, RES 10), so its pitch shows
+        //    the cutoff directly; VCF LFO stepped 0 -> 10 with a slow LFO.
+        //    Why: how far the LFO moves the cutoff at each VCF LFO setting is unmeasured.
+        for cut in [4.0, 6] {
+            var p = home
+            p.saw = false
+            p[.vcfFreq] = cut; p[.vcfRes] = 10
+            p[.lfoRate] = 3; p[.lfoDelay] = 0
+            let (e, len) = sweep(.vcfLfo, depths, every: 4.0)
+            t.append(RigTest(name: "left_vcf_lfo_cut\(fmt(cut))", group: "left", panel: p, events: e, length: len,
+                             notes: "Self-osc at cutoff \(fmt(cut)), LFO RATE 3, VCF LFO 0-10, 4 s each"))
+        }
+
+        // 3. LFO PWM depth: pulse with PWM source LFO, DCO PWM stepped 0 -> 10.
+        //    Why: how wide the LFO swings the pulse at each PWM setting is unmeasured.
+        do {
+            var p = home
+            p.saw = false; p.pulse = true; p.pwmManual = false
+            p[.lfoRate] = 3; p[.lfoDelay] = 0
+            let (e, len) = sweep(.dcoPwm, depths, every: 4.0)
+            t.append(RigTest(name: "left_pwm_lfo", group: "left", panel: p, events: e, length: len,
+                             notes: "Pulse, PWM from LFO, LFO RATE 3, DCO PWM 0-10, 4 s each"))
+        }
+
+        // 4. Known gaps: self-oscillation start-up at low cutoff, and resonance at low cutoff.
+        //    Why: the engine takes 2-4 s to start self-oscillating at cutoff <= 3 (the 106 is
+        //    instant), and its RES 8 at low cutoff is weaker than measured (k 3.7 vs 4.2).
+        for cut in [2.0, 3] {
+            var p = home
+            p.saw = false
+            p[.vcfFreq] = cut; p[.vcfRes] = 10
+            let e = (0..<4).flatMap { hold(C3, for: 1.5, at: Double($0) * 2.0) }
+            t.append(RigTest(name: "left_selfosc_start_cut\(fmt(cut))", group: "left", panel: p, events: e, length: 8.2,
+                             notes: "Oscillators off, RES 10, cutoff \(fmt(cut)): how fast oscillation starts, 4 notes"))
+        }
+        for cut in [2.0, 3] {
+            var p = home
+            p.saw = false
+            p[.dcoNoise] = 10
+            p[.vcfFreq] = cut; p[.vcfRes] = 8
+            t.append(RigTest(name: "left_noise_cut\(fmt(cut))_res8", group: "left", panel: p,
+                             events: hold(C3, for: 4), length: 4.6, notes: "Noise, RES 8 at low cutoff: resonance peak"))
+        }
+        return t
+    }
+
     /// Loudest thing in the plan, used for setting the input gain.
     static var loudest: Panel {
         var p = Panel.home

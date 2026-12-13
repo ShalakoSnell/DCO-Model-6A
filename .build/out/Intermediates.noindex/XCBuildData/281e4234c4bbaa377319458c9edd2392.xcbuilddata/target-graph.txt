@@ -1,9 +1,0 @@
-Target dependency graph (4 targets)
-Target 'AllExcludingTests' in project 'Aggregate'
-➜ Explicit dependency on target 'DCOModel6A-product' in project 'DCOModel6A'
-➜ Explicit dependency on target 'measure-rig-product' in project 'DCOModel6A'
-➜ Explicit dependency on target 'SynthCore' in project 'DCOModel6A'
-Target 'measure-rig-product' in project 'DCOModel6A' (no dependencies)
-Target 'DCOModel6A-product' in project 'DCOModel6A'
-➜ Explicit dependency on target 'SynthCore' in project 'DCOModel6A'
-Target 'SynthCore' in project 'DCOModel6A' (no dependencies)
